@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عمي عمار هوهو</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: #222;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-family: sans-serif;
+    padding: 0 10px;
+  }
+
+  h1 {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 18px;
+    color: #ffdd57;
+    text-shadow: 2px 2px 5px black;
+    word-break: break-word;
+  }
+
+  #play-btn {
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    z-index: 1000;
+  }
+
+  .random-video {
+    position: absolute;
+    width: 40vw;
+    max-width: 200px;
+    height: auto;
+    transform-origin: center;
+    pointer-events: none;
+    z-index: 999;
+  }
+
+  @media (max-width: 480px) {
+    h1 {
+      font-size: 16px;
+    }
+    #play-btn {
+      font-size: 14px;
+      padding: 6px 12px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<h1>القوتتتت تاج راسي عمار شكرك ما بيكون عادي 30 رياللللل , اكثر من لين حتى</h1>
+<br>
+<h1>تسسسسسسسجيلل دخول لعيون ابو علييي</h1>
+<button id="play-btn">تسجيل ددخوووللل ✌🏻✌🏻✌🏻😹😹</button>
+<br><br><br>
+<a href="pass.html"><h3>سري</h3></a>
+
+<script>
+const btn = document.getElementById('play-btn');
+
+btn.addEventListener('click', () => {
+  const video = document.createElement('video');
+  video.src = 'WhatsApp Video 2025-11-28 at 10.17.50 PM (1).mp4';
+  video.autoplay = true;
+  video.muted = false;
+  video.playsInline = true;
+  video.classList.add('random-video');
+
+  const screenWidth = window.innerWidth;
+  const screenHeight = window.innerHeight;
+  const posX = Math.random() * (screenWidth - 200);
+  const posY = Math.random() * (screenHeight - 150);
+  const rotation = Math.random() * 60 - 30;
+
+  video.style.left = posX + 'px';
+  video.style.top = posY + 'px';
+  video.style.transform = `rotate(${rotation}deg)`;
+
+  document.body.appendChild(video);
+
+  video.addEventListener('ended', () => {
+    video.remove();
+  });
+});
+</script>
+
+</body>
+</html>

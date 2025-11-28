@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مهم</title>
+<style>
+  body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #222;
+    color: white;
+    padding: 0 10px;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+    width: 80%;
+    max-width: 250px;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff69b4;
+    color: white;
+    cursor: pointer;
+  }
+
+  #result {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #ffff57;
+    text-align: center;
+    word-break: break-word;
+  }
+
+  @media (max-width: 480px) {
+    h2 {
+      font-size: 16px;
+    }
+    input {
+      font-size: 14px;
+      padding: 8px;
+    }
+    button {
+      font-size: 14px;
+      padding: 8px 16px;
+    }
+    #result {
+      font-size: 14px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<h2>ادخل الكلمة الصحيحة:</h2>
+<input type="text" id="wordInput" placeholder="اكتب الكلمة هنا">
+<button id="checkBtn">تحقق</button>
+
+<div id="result"></div>
+
+<script>
+const correctWord = "12345678";
+const input = document.getElementById('wordInput');
+const btn = document.getElementById('checkBtn');
+const result = document.getElementById('result');
+
+btn.addEventListener('click', () => {
+  const userWord = input.value.trim();
+  if (userWord === correctWord) {
+    result.textContent = "صح عليك يا مجنون";
+    setTimeout(() => window.location.href = "ahhh.html", 2000);
+  } else {
+    result.textContent = "غلطك في عيني صواب";
+    setTimeout(() => window.location.href = "ahhh.html", 2000);
+  }
+});
+</script>
+
+</body>
+</html>
